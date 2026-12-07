@@ -72,6 +72,15 @@ function isCollectionTarget(status: string): boolean {
   return status === '受注' || status === '完了'
 }
 
+function staffFamilyName(name: string | null | undefined): string {
+  const trimmed = String(name || '').replace(/[\s　]+/g, ' ').trim()
+  if (!trimmed || trimmed === '不明') return ''
+  const [family, given] = trimmed.split(' ')
+  if (given) return family
+  if (family.length === 4) return family.slice(0, 2)
+  return family
+}
+
 function isoDay(value: string | null | undefined): string {
   const day = String(value || '').slice(0, 10)
   return /^\d{4}-\d{2}-\d{2}$/.test(day) ? day : ''
@@ -124,6 +133,7 @@ function collectionScheduleForCase(
 type ContractReportRow = {
   customer_name: string
   subject: string
+  staff_family: string
   business_total: number
   billing_scheduled_on: string | null
   collection_month_label: string
@@ -807,6 +817,7 @@ export default function CaseListPage() {
         return {
           customer_name: row.customer_name || '不明',
           subject: row.subject || '-',
+          staff_family: staffFamilyName(row.staff_name),
           business_total: storedBusiness !== 0 ? storedBusiness : amounts.businessTotal,
           billing_scheduled_on: row.billing_scheduled_on,
           collection_month_label: collection.label,
@@ -1165,7 +1176,7 @@ export default function CaseListPage() {
                         {table.rows.map((row, index) => (
                           <tr key={`${table.fiscalYear}-${row.customer_name}-${row.subject}-${index}`}>
                             <td style={printMonthTdStyle}>{row.customer_name}</td>
-                            <td style={printMonthTdStyle}>{row.subject}</td>
+                            <td style={printMonthTdStyle}>{row.staff_family ? `${row.subject} 担当：【${row.staff_family}】` : row.subject}</td>
                             <td style={printMonthAmountStyle}>{formatSheetAmount(row.business_total)}</td>
                             <td style={printMonthDateStyle}>{row.billing_scheduled_on ? formatReportDate(row.billing_scheduled_on) : '—'}</td>
                             {table.slots.map((slot) => (
