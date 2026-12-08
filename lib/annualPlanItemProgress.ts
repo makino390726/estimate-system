@@ -389,7 +389,8 @@ export function buildItemMonthProgress(
     if (month == null) continue
     const qty = Number(actual.qty || 0)
     const amount = Number(actual.amount_ex_tax || 0)
-    if (qty === 0 && amount === 0) continue
+    // 金額0は台数も含めて実績にしない。マイナスは返品なので残す。
+    if (amount === 0) continue
 
     let bestIdx = -1
     let bestScore = 0
