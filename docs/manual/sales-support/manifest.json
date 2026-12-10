@@ -1,0 +1,197 @@
+{
+  "capturedAt": "2026-12-10T02:52:10.863Z",
+  "baseUrl": "https://estimate-system-ten.vercel.app",
+  "pages": [
+    {
+      "file": "00-menu.png",
+      "title": "メインメニュー",
+      "status": "ok"
+    },
+    {
+      "file": "01-estimate.png",
+      "title": "見積書作成",
+      "status": "ok"
+    },
+    {
+      "file": "02-contract.png",
+      "title": "売買契約書",
+      "status": "ok"
+    },
+    {
+      "file": "03-cases.png",
+      "title": "案件一覧",
+      "status": "ok"
+    },
+    {
+      "file": "04-deal-rank.png",
+      "title": "営業活動",
+      "status": "ok"
+    },
+    {
+      "file": "05-service-repair.png",
+      "title": "出張修理管理表",
+      "status": "ok"
+    },
+    {
+      "file": "06-weak-points.png",
+      "title": "修理ダッシュボード",
+      "status": "ok"
+    },
+    {
+      "file": "07-repair-requests.png",
+      "title": "修理案件管理",
+      "status": "ok"
+    },
+    {
+      "file": "08-repair-sales.png",
+      "title": "部品等売上処理",
+      "status": "ok"
+    },
+    {
+      "file": "09-machine-cards.png",
+      "title": "機械カルテ",
+      "status": "ok"
+    },
+    {
+      "file": "10-repair-dashboard.png",
+      "title": "故障分析",
+      "status": "ok"
+    },
+    {
+      "file": "11-lineworks.png",
+      "title": "LINE WORKS連携",
+      "status": "ok"
+    },
+    {
+      "file": "12-order-new.png",
+      "title": "注文書作成",
+      "status": "ok"
+    },
+    {
+      "file": "13-orders.png",
+      "title": "注文受付確認",
+      "status": "ok"
+    },
+    {
+      "file": "14-products.png",
+      "title": "商品検索",
+      "status": "ok"
+    },
+    {
+      "file": "15-products-import.png",
+      "title": "商品マスタ取込",
+      "status": "ok"
+    },
+    {
+      "file": "16-customer-karte.png",
+      "title": "顧客カルテ",
+      "status": "ok"
+    },
+    {
+      "file": "17-customers.png",
+      "title": "顧客マスタ",
+      "status": "ok"
+    },
+    {
+      "file": "18-staffs.png",
+      "title": "担当者マスタ",
+      "status": "ok"
+    },
+    {
+      "file": "19-warehouses.png",
+      "title": "倉庫登録",
+      "status": "ok"
+    },
+    {
+      "file": "20-stock.png",
+      "title": "在庫一覧",
+      "status": "ok"
+    },
+    {
+      "file": "21-performance.png",
+      "title": "担当者別実績表",
+      "status": "ok"
+    },
+    {
+      "file": "22-plan.png",
+      "title": "製造計画一覧",
+      "status": "ok"
+    },
+    {
+      "file": "23-annual-sheet.png",
+      "title": "年度計画シート",
+      "status": "ok"
+    },
+    {
+      "file": "24-annual.png",
+      "title": "年度計画進捗",
+      "status": "ok"
+    },
+    {
+      "file": "25-quota.png",
+      "title": "営業所ノルマ",
+      "status": "ok"
+    },
+    {
+      "file": "26-sales-analysis.png",
+      "title": "売上分析",
+      "status": "ok"
+    },
+    {
+      "file": "27-approval.png",
+      "title": "案件詳細",
+      "status": "ok"
+    },
+    {
+      "file": "02-contract-print.png",
+      "title": "売買契約書 印刷（表面）",
+      "status": "ok"
+    },
+    {
+      "file": "02-contract-terms.png",
+      "title": "売買契約書 印刷（裏面・売買約款）",
+      "status": "ok"
+    },
+    {
+      "file": "01-estimate-print.png",
+      "title": "見積書 印刷",
+      "status": "ok"
+    },
+    {
+      "file": "04-deal-rank-print.png",
+      "title": "営業活動 印刷",
+      "status": "ok"
+    },
+    {
+      "file": "03-cases-print.png",
+      "title": "案件明細表 印刷",
+      "status": "fail",
+      "error": "Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed."
+    },
+    {
+      "file": "03-contract-report-print.png",
+      "title": "受注・完了 印刷",
+      "status": "ok"
+    },
+    {
+      "file": "13-orders-print.png",
+      "title": "注文書 印刷",
+      "status": "ok"
+    },
+    {
+      "file": "21-performance-print.png",
+      "title": "担当者別実績 印刷",
+      "status": "ok"
+    },
+    {
+      "file": "22-plan-print.png",
+      "title": "製造計画 印刷",
+      "status": "ok"
+    },
+    {
+      "file": "24-annual-print.png",
+      "title": "年度計画進捗 印刷",
+      "status": "ok"
+    }
+  ]
+}

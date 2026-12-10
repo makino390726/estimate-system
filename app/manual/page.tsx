@@ -3,6 +3,7 @@ import fs from 'fs'
 import path from 'path'
 
 const SYSTEM_MANUAL = 'estimate-system-manual.docx'
+const SALES_SUPPORT_MANUAL = 'sanshu-sales-support.docx'
 const LINEWORKS_MANUAL = 'LINEWORKS運用方法.docx'
 
 type ManualFile = {
@@ -13,6 +14,12 @@ type ManualFile = {
 }
 
 const MANUAL_FILES: ManualFile[] = [
+    {
+        id: 'sales-support',
+        fileName: SALES_SUPPORT_MANUAL,
+        title: 'sanshu sales support',
+        description: '各画面の機能と、印刷がある画面の印刷イメージ。見積、売買契約書、案件、修理、注文、計画。',
+    },
     {
         id: 'system',
         fileName: SYSTEM_MANUAL,
