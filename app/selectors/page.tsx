@@ -88,8 +88,8 @@ export default function MasterSelectorPage() {
               <Link href="/cases/new" className="selector-button primary">
                 見積書作成
               </Link>
-              <Link href="/cases/import-excel" className="selector-button primary">
-                Excel取込
+              <Link href="/cases/sales-contract" className="selector-button primary">
+                売買契約書
               </Link>
             </div>
           </div>

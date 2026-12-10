@@ -927,11 +927,18 @@ export default function CaseApprovalPage() {
     <div style={{ padding: 24, maxWidth: 1200, margin: '0 auto', fontSize: 12, color: '#e2e8f0' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
         <h1 style={{ marginTop: 0, color: '#fff' }}>案件詳細・承認 (ID: {caseId})</h1>
-        <Link href="/cases/list">
-          <button className="selector-button" style={{ padding: '8px 16px', color: '#fff' }}>
-            ← 案件一覧に戻る
-          </button>
-        </Link>
+        <div style={{ display: 'flex', gap: 8 }}>
+          <Link href={`/cases/sales-contract?caseId=${caseId}`}>
+            <button className="selector-button" style={{ padding: '8px 16px', color: '#fff' }}>
+              売買契約書
+            </button>
+          </Link>
+          <Link href="/cases/list">
+            <button className="selector-button" style={{ padding: '8px 16px', color: '#fff' }}>
+              ← 案件一覧に戻る
+            </button>
+          </Link>
+        </div>
       </div>
 
       {msg && (

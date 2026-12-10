@@ -1095,6 +1095,13 @@ export default function CaseListPage() {
                     明細表示
                   </button>
                   <button
+                    onClick={() => router.push(`/cases/sales-contract?caseId=${c.case_id}`)}
+                    className="btn-3d"
+                    style={{ fontSize: 11, padding: '4px 12px', backgroundColor: '#1d4ed8', color: '#fff' }}
+                  >
+                    契約書
+                  </button>
+                  <button
                     onClick={() => handleDelete(c.case_id)}
                     className="btn-3d"
                     style={{

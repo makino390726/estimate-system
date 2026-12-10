@@ -124,7 +124,7 @@ export default function HomePage() {
               </div>
             </Link>
 
-            <Link href="/cases/import-excel" className="selector-card">
+            <Link href="/cases/sales-contract" className="selector-card">
               <div>
                 <h4
                   style={{
@@ -133,7 +133,7 @@ export default function HomePage() {
                     fontWeight: 600,
                   }}
                 >
-                  📥 Excel見積インポート
+                  売買契約書
                 </h4>
                 <p
                   style={{
@@ -142,7 +142,7 @@ export default function HomePage() {
                     color: "#777",
                   }}
                 >
-                  Excelファイルから見積書を取込
+                  見積案件から売買契約書の控えを作る
                 </p>
               </div>
             </Link>
