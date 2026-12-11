@@ -135,10 +135,10 @@ const PrintEstimate = forwardRef<HTMLDivElement, PrintEstimateProps>((props, ref
   const taxAmount = Math.floor(subtotalAfterDiscount * taxRate)
   const totalAmount = subtotalAfterDiscount + taxAmount
 
-  // あて先の下。通常は総金額、単価見積は「単価御見積」
+  // あて先の下。通常は総金額、単価見積は「単価御見積り　（税抜き）」
   const totalAmountBlock = hideTotals ? (
     <div style={{ display: 'inline-block', borderBottom: '2px solid #000', paddingBottom: 2 }}>
-      <span style={{ fontSize: 20, fontWeight: 'bold' }}>単価御見積</span>
+      <span style={{ fontSize: 20, fontWeight: 'bold', whiteSpace: 'nowrap' }}>単価御見積り　（税抜き）</span>
     </div>
   ) : (
     <div style={{ display: 'inline-block', borderBottom: '2px solid #000', paddingBottom: 0 }}>

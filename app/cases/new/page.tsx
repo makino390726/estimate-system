@@ -814,7 +814,7 @@ export default function CaseNewPage() {
       alert('定価と掛率を入力してください')
       return
     }
-    const calculated = Math.floor(priceModalListPrice * (priceModalRate / 100))
+    const calculated = Math.round(priceModalListPrice * (priceModalRate / 100))
     setPriceModalCalculatedPrice(calculated)
   }
 
